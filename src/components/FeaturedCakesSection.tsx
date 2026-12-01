@@ -34,26 +34,20 @@ export function FeaturedCakesSection({
       aria-labelledby="featured-cakes-heading"
       className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8"
     >
-      <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-        <div className="max-w-2xl">
-          <p className="text-xs font-semibold tracking-[0.2em] text-[#8D584F] uppercase">
-            OUR SIGNATURE MENU
-          </p>
-          <h2
-            id="featured-cakes-heading"
-            className="mt-2 font-serif text-3xl font-semibold tracking-tight text-[#3B2318] sm:text-4xl"
-          >
-            Featured Cakes &amp; Sweet Creations
-          </h2>
-          <p className="mt-3 text-base leading-relaxed text-[#694C3D]">
-            Explore our favourite 100% eggless celebration cakes. Choose your
-            favourite design, pick a flavour, and send your enquiry directly on
-            WhatsApp.
-          </p>
-        </div>
-
-        <p className="rounded-2xl border border-[#E7DBD0] bg-[#FFFDF9] px-4 py-2.5 text-xs text-[#6B4F40]">
-          100% eggless · Baked fresh to order · Pricing confirmed on WhatsApp
+      <div className="max-w-2xl">
+        <p className="text-xs font-semibold tracking-[0.2em] text-[#8D584F] uppercase">
+          OUR SIGNATURE MENU
+        </p>
+        <h2
+          id="featured-cakes-heading"
+          className="mt-2 font-serif text-3xl font-semibold tracking-tight text-[#3B2318] sm:text-4xl"
+        >
+          Featured Cakes &amp; Sweet Creations
+        </h2>
+        <p className="mt-3 text-base leading-relaxed text-[#694C3D]">
+          Explore our favourite 100% eggless celebration cakes. Choose your
+          favourite design, pick a flavour, and send your enquiry directly on
+          WhatsApp.
         </p>
       </div>
 

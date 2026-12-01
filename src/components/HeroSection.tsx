@@ -70,44 +70,22 @@ export function HeroSection({ onOpenOrderModal }: HeroSectionProps) {
               Order on WhatsApp
             </button>
           </div>
-
-          <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-[#E7DBD0] pt-5 text-xs font-medium text-[#6B4F40] sm:mt-8">
-            <span>100% Eggless &amp; Vegetarian</span>
-            <span aria-hidden="true" className="text-[#CBBFB4]">
-              •
-            </span>
-            <span>Handcrafted in small batches</span>
-            <span aria-hidden="true" className="text-[#CBBFB4]">
-              •
-            </span>
-            <span>Direct WhatsApp ordering</span>
-          </div>
         </div>
 
         {/* Right hero editorial photo */}
         <div className="lg:col-span-6">
           <div className="relative mx-auto max-w-xl lg:max-w-none">
             <CakeImage
-              src="/images/hero-cake.jpg"
-              alt="Signature homemade 100% eggless celebration cake frosted in warm cream buttercream with blush accents, pressed edible flowers, and fresh berries on a ceramic stand"
-              aspectRatio="16/10"
-              fit="cover"
-              position="hero-upper"
+              src="/images/hero-tvishas-flavour.jpg"
+              alt="Tvisha's Flavour baker finishing a two-tier pink and ivory floral cake with gold pearls in a warm homemade kitchen studio"
+              aspectRatio="16/9"
+              fit="contain"
+              position="center"
               priority
               sizes="(max-width: 1024px) 100vw, 48vw"
               className="rounded-[2rem] border border-[#E7DBD0] shadow-[0_20px_50px_rgba(59,35,24,0.09)]"
               imageClassName="duration-700 hover:scale-[1.02]"
             />
-
-            {/* Subtle editorial caption card */}
-            <div className="mt-3 rounded-2xl border border-[#E7DBD0] bg-[#FFFDF9]/95 px-4 py-3 shadow-sm backdrop-blur-sm sm:absolute sm:right-4 sm:bottom-4 sm:mt-0 sm:max-w-[260px]">
-              <p className="text-[11px] font-semibold tracking-[0.16em] text-[#8D584F] uppercase">
-                From Our Home Kitchen
-              </p>
-              <p className="mt-1 font-serif text-base font-medium text-[#3B2318]">
-                Thoughtful cakes made to order—enquire directly on WhatsApp.
-              </p>
-            </div>
           </div>
         </div>
       </div>

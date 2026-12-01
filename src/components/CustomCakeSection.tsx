@@ -151,10 +151,6 @@ export function CustomCakeSection() {
                 <MessageCircle className="h-4 w-4" aria-hidden="true" />
                 Create Your Custom Cake
               </a>
-              <p className="mt-2.5 text-xs text-[#7A5C4B]">
-                Prefer a quick chat? Opens WhatsApp with a prefilled custom cake
-                enquiry.
-              </p>
             </div>
           </div>
 

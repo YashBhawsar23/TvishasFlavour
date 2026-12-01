@@ -26,7 +26,7 @@ export function Footer() {
           {/* Brand */}
           <div className="md:col-span-5">
             <a href="#home" aria-label={`${siteConfig.name} Home`}>
-              <BrandLogo />
+              <BrandLogo variant="footer" />
             </a>
             <p className="mt-4 font-serif text-lg italic text-[#8D584F]">
               &ldquo;{siteConfig.tagline}&rdquo;

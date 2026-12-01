@@ -5,7 +5,7 @@ export type CategoryId =
   | "designer"
   | "customised";
 
-export type ImageAspectRatio = "4/5" | "1/1" | "4/3" | "16/10" | "16/9";
+export type ImageAspectRatio = "4/5" | "9/10" | "1/1" | "4/3" | "16/10" | "16/9";
 export type ImageFitMode = "contain" | "cover";
 export type ImageFocalPosition = "center" | "top" | "bottom" | "hero-upper";
 

@@ -19,6 +19,7 @@ interface CakeImageProps {
 
 const ASPECT_CLASSES: Record<ImageAspectRatio, string> = {
   "4/5": "aspect-[4/5]",
+  "9/10": "aspect-[9/10]",
   "1/1": "aspect-square",
   "4/3": "aspect-[4/3]",
   "16/10": "aspect-[16/10]",

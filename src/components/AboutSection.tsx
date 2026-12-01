@@ -16,8 +16,8 @@ export function AboutSection() {
           <CakeImage
             src={aboutContent.image}
             alt={aboutContent.imageAlt}
-            aspectRatio="4/3"
-            fit="cover"
+            aspectRatio="9/10"
+            fit="contain"
             position="center"
             sizes="(max-width: 1024px) 100vw, 42vw"
             className="rounded-[2rem] border border-[#E7DBD0] shadow-[0_18px_45px_rgba(59,35,24,0.08)]"
@@ -42,7 +42,7 @@ export function AboutSection() {
             ))}
           </div>
 
-          <ul className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-3">
+          <ul className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
             {aboutContent.highlights.map((highlight) => (
               <li
                 key={highlight}

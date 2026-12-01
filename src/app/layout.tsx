@@ -38,10 +38,10 @@ export const metadata: Metadata = {
     description: `${siteConfig.tagline} ${siteConfig.description}`,
     images: [
       {
-        url: "/images/hero-cake.jpg",
-        width: 1200,
-        height: 900,
-        alt: `${siteConfig.name} — Homemade Celebration Cakes`,
+        url: "/images/hero-tvishas-flavour.jpg",
+        width: 1024,
+        height: 576,
+        alt: `${siteConfig.name} — Homemade 100% Eggless Celebration Cakes`,
       },
     ],
   },
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: pageTitle,
     description: siteConfig.description,
-    images: ["/images/hero-cake.jpg"],
+    images: ["/images/hero-tvishas-flavour.jpg"],
   },
 };
 

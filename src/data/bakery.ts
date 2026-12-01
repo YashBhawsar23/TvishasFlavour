@@ -150,12 +150,11 @@ export const aboutContent = {
     "Led by home baker Mrs. Kiran Bhagwat Bhawsar in Gouridham Colony, Khargone, Tvisha's Flavour crafts 100% eggless, homemade celebration cakes made fresh to order.",
     "From timeless vanilla, pineapple, and chocolate favourites to signature Indian fusion flavours like Rose Rabadi, Thandai Rabadi, Rasmalai, and Lotus Biscoff, every cake is thoughtfully prepared to bring warmth to your special moments.",
   ],
-  image: "/images/about-baker.jpg",
+  image: "/images/about-tvishas-flavour.jpg",
   imageAlt:
-    "Home bakery wooden worktable with a freshly frosted vanilla cake, brass palette knife, berries, and vanilla beans",
+    "Mrs. Kiran Bhagwat Bhawsar wearing a Tvisha's Flavour Homemade Cakes apron while piping gold detailing onto a two-tier pink and ivory floral cake",
   highlights: [
     "100% Eggless & Homemade",
-    "Direct WhatsApp Ordering",
     "Classic & Fusion Flavours",
   ],
 };
