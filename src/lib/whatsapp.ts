@@ -25,36 +25,17 @@ export function buildWhatsAppUrl(
 }
 
 /**
- * Constructs a general WhatsApp enquiry message for hero, header, and contact CTAs.
+ * Constructs a simple, ready-to-send general WhatsApp enquiry message for contact and footer CTAs.
  */
 export function buildGeneralEnquiryMessage(): string {
-  return [
-    `Hello! I would like to enquire about ordering a cake from ${siteConfig.name}.`,
-    "",
-    "Occasion: [Please share your occasion]",
-    "Preferred Flavour / Cake: [Let us know what you have in mind]",
-    "Approximate Weight: [e.g., 500 g / 1 kg]",
-    "Required Date: [DD/MM/YYYY]",
-    "",
-    "Please share availability and pricing. Thank you!",
-  ].join("\n");
+  return `Hello! I visited the ${siteConfig.name} website and would like to enquire about ordering a cake. Could you please share availability and details? Thank you!`;
 }
 
 /**
- * Constructs a prefilled WhatsApp message for the Custom Cake section CTA.
+ * Constructs a simple, ready-to-send WhatsApp message for the Custom Cake quick-chat CTA.
  */
 export function buildQuickCustomCakeMessage(): string {
-  return [
-    `Hello! I have a custom cake idea I would love to discuss with ${siteConfig.name}.`,
-    "",
-    "Occasion: [Birthday / Anniversary / Celebration]",
-    "Preferred Flavour: [Your choice]",
-    "Approximate Weight: [e.g., 1 kg / 1.5 kg / 2-tier]",
-    "Required Date: [DD/MM/YYYY]",
-    "Design Idea: [Theme, colours, or inspiration]",
-    "",
-    "Please share availability and an estimate. Thank you!",
-  ].join("\n");
+  return `Hello! I would like to discuss a custom cake order with ${siteConfig.name}. Could you please share availability and design options? Thank you!`;
 }
 
 /**
