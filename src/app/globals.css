@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  --background: #faf6f0;
+  --surface: #fffdf9;
+  --surface-muted: #f3ece2;
+  --foreground: #3b2318;
+  --foreground-muted: #694c3d;
+  --blush: #ebc8c3;
+  --blush-soft: #f7eae8;
+  --blush-deep: #b8766e;
+  --border: #e7dbd0;
+  --whatsapp: #2e6f4e;
+  --whatsapp-hover: #24593e;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-foreground: var(--foreground);
+  --color-foreground-muted: var(--foreground-muted);
+  --color-blush: var(--blush);
+  --color-blush-soft: var(--blush-soft);
+  --color-blush-deep: var(--blush-deep);
+  --color-border: var(--border);
+  --color-whatsapp: var(--whatsapp);
+  --color-whatsapp-hover: var(--whatsapp-hover);
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+::selection {
+  background-color: #ebc8c3;
+  color: #3b2318;
+}
